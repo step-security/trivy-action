@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "aquasecurity/trivy-action",
+    "synced_tag": "v0.36.0",
+    "synced_commit": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
+    "archived": false
+  }
+}
